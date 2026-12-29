@@ -2,7 +2,7 @@
 
 <img src="https://github.com/Matembotech/Matembotech/blob/main/assets/images/Image1.png" width="100%" alt="Ibrahim Maulid - Developer Banner" />
 
-# IBRAHIM MAULID
+# IBRAHIM ABDULRAHMAN MAULID
 
 ### FULL-STACK DEVELOPER · SOFTWARE ENGINEER · MATEMBO TECH
 
