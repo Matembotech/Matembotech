@@ -1,149 +1,107 @@
-# Ibrahim Maulid
-### Full-Stack Developer | Software Developer | Founder of Matembo Tech
+ <div align="center">
 
-I build modern digital experiences, web applications, mobile applications, and software solutions that help businesses and individuals solve real-world problems.
+<img src="https://github.com/Matembotech/Matembotech/blob/main/assets/images/Image1.png" width="100%" alt="Ibrahim Maulid - Developer Banner" />
 
-I am passionate about turning ideas into practical, reliable, and user-friendly digital products — from initial concepts and interface design to development, deployment, and continuous improvement.
+# IBRAHIM MAULID
 
-**Building technology that solves real problems.**
+### FULL-STACK DEVELOPER · SOFTWARE ENGINEER · MATEMBO TECH
 
----
+*Building Digital Experiences. Developing Practical Solutions.*
 
-## About Me
-
-- Full-Stack Developer focused on building practical digital solutions.
-- Founder of **Matembo Tech**, a digital solutions and software development brand.
-- Experienced in developing responsive websites and full-stack applications.
-- Interested in business management systems, mobile applications, automation, and AI integration.
-- Focused on writing maintainable code, improving system performance, and delivering meaningful user experiences.
-
-## What I Do
-
-| Service | Description |
-|---|---|
-| Web Development | Responsive websites and modern web applications. |
-| Mobile App Development | Functional mobile applications and business tools. |
-| Software Development | Custom systems designed around business requirements. |
-| UI/UX & Graphics Design | Clean interfaces and visual digital experiences. |
-| Business Automation | Digital solutions that simplify business operations. |
-
-## Selected Projects
-
-A selection of projects demonstrating my approach to building practical digital solutions.
-
-### 1. Smart Retail Management System
-**Technologies:** Flutter, Python, FastAPI, Next.js, PostgreSQL.
-
-A retail management solution designed to simplify supermarket operations through:
-
-- Point of Sale (POS) operations.
-- Product and inventory management.
-- Employee access and permissions.
-- Sales and financial monitoring.
-- Business reports and dashboard analytics.
-
-**Status:** Ongoing development.
-
-### 2. QuizzApp Platform
-**Technologies:** React, TypeScript.
-
-An interactive quiz platform designed to provide users with an engaging digital learning and assessment experience.
-
-### 3. Jeje Cake Bakery Website
-**Technologies:** Next.js, TypeScript.
-
-A business website developed to establish an online presence for a bakery and showcase its products and services.
-
-### 4. Laki Construction Co. Ltd
-**Technologies:** HTML, CSS, JavaScript.
-
-A company website designed to present construction services and establish a professional digital presence.
-
-### 5. Birthday Wishes — AURA
-**Technologies:** React, Tailwind CSS, Supabase.
-
-A creative digital experience focused on personalized birthday wishes and interactive presentation.
-
----
-
-## Technology Stack
-
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend Development**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**Mobile Development**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Tools & Deployment**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
----
-
-## Current Focus
-
-- Building production-oriented web and mobile applications.
-- Developing scalable backend systems and REST APIs.
-- Improving software architecture and application performance.
-- Exploring practical AI integrations and automation.
-- Creating technology solutions for real-world business challenges.
-
----
-
-## GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Matembotech&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matembotech&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-111111?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Matembotech)
 
 </div>
 
 ---
 
-## Let's Work Together
-
-Have a project idea, business challenge, or collaboration opportunity?
-
-I would be happy to connect and explore how technology can help bring your ideas to life.
-
-**Email:** [ibrahimmaulid551@gmail.com](mailto:ibrahimmaulid551@gmail.com)
-
-**Portfolio:** [Visit My Portfolio](YOUR_PORTFOLIO_URL)
-
-**GitHub:** [@Matembotech](https://github.com/Matembotech)
-
----
+<h3 align="center">⚡ TECHNOLOGIES & TOOLS</h3>
 
 <div align="center">
 
-### MATEMBO TECH
+**FRONTEND**
 
-*Building Digital Experiences. Developing Practical Solutions.*
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+
+**BACKEND**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,php,laravel" />
+
+**MOBILE DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=flutter,dart" />
+
+**DATABASES & CLOUD**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,firebase" />
+
+**TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel,linux" />
+
+</div>
+
+---
+
+<h3 align="center">🚀 FEATURED PROJECTS</h3>
+
+<div align="center">
+
+<a href="YOUR_PROJECT_1_URL">
+<img src="https://img.shields.io/badge/SMART%20RETAIL-Management%20System-0D9488?style=for-the-badge" />
+</a>
+
+<a href="YOUR_PROJECT_2_URL">
+<img src="https://img.shields.io/badge/QUIZZAPP-Quiz%20Platform-6366F1?style=for-the-badge" />
+</a>
+
+<a href="YOUR_PROJECT_3_URL">
+<img src="https://img.shields.io/badge/JEJE%20CAKE-Bakery%20Website-E879A0?style=for-the-badge" />
+</a>
+
+<a href="YOUR_PROJECT_4_URL">
+<img src="https://img.shields.io/badge/LAKI%20CONSTRUCTION-Company%20Website-64748B?style=for-the-badge" />
+</a>
+
+<a href="YOUR_PROJECT_5_URL">
+<img src="https://img.shields.io/badge/AURA-Birthday%20Experience-8B5CF6?style=for-the-badge" />
+</a>
+
+</div>
+
+---
+
+<h3 align="center">📊 GITHUB STATISTICS</h3>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Matembotech&show_icons=true&hide_border=true&theme=transparent" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matembotech&layout=compact&hide_border=true&theme=transparent" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Matembotech&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+<h3 align="center">🌐 CONNECT WITH ME</h3>
+
+<div align="center">
+
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="YOUR_INSTAGRAM_URL"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="YOUR_FACEBOOK_URL"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="YOUR_TIKTOK_URL"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="./assets/images/gif4.gif" width="100%" alt="Matembo Tech animation" />
+
+**© IBRAHIM MAULID · MATEMBO TECH**
 
 </div>
