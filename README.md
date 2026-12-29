@@ -43,7 +43,7 @@
 
 ---
 
-<h3 align="center">🚀 FEATURED PROJECTS</h3>
+<h3 align="center"> FEATURED PROJECTS</h3>
 
 <div align="center">
 
